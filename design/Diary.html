@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diary — Nafs Warrior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abf44dacad1aa63e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'desert-bg': '#FFF8F6',
+        'desert-surface': '#FFFFFF',
+        'desert-accent': '#8C4F3C',
+        'desert-accent-dim': '#FFE9E4',
+        'desert-text': '#3E2F2B',
+        'desert-border': '#F6DDD7',
+        'light-primary': '#2B6A53',
+        'light-on-primary': '#E5FFF1',
+        'light-primary-container': '#B0F0D3',
+        'light-on-primary-container': '#1B5C46',
+        'light-secondary': '#4D6459',
+        'light-on-secondary': '#E5FFF1',
+        'light-secondary-container': '#CFE9DA',
+        'light-on-secondary-container': '#40574C',
+        'light-tertiary': '#2E676F',
+        'light-on-tertiary': '#EBFCFF',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-background': '#F6FAF6',
+        'light-on-background': '#2B3530',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D2DDD5',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E8F0EA',
+        'light-surface-container-high': '#E2EAE4',
+        'light-surface-container-highest': '#DAE5DE',
+        'light-on-surface': '#2B3530',
+        'light-on-surface-variant': '#57615C',
+        'light-outline': '#737D77',
+        'light-outline-variant': '#DAE5DE',
+        'dark-primary': '#9FCEDE',
+        'dark-on-primary': '#124653',
+        'dark-primary-container': '#295966',
+        'dark-on-primary-container': '#BBEBFB',
+        'dark-secondary': '#B2CAD3',
+        'dark-on-secondary': '#2D434B',
+        'dark-secondary-container': '#283F46',
+        'dark-on-secondary-container': '#ABC3CC',
+        'dark-tertiary': '#D5E3FF',
+        'dark-on-tertiary': '#3B5375',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-background': '#0E1416',
+        'dark-on-background': '#DDE7EB',
+        'dark-surface': '#141B1D',
+        'dark-surface-dim': '#0B0F10',
+        'dark-surface-container-low': '#0E1416',
+        'dark-surface-container': '#141B1D',
+        'dark-surface-container-high': '#192123',
+        'dark-surface-container-highest': '#1E272A',
+        'dark-on-surface': '#DDE7EB',
+        'dark-on-surface-variant': '#A3ADB0',
+        'dark-outline': '#6D777B',
+        'dark-outline-variant': '#293235',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'pill': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '900' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '900' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'arabic-ayah': ['21px', { lineHeight: '38px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;900&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto pb-24">
+    <header class="px-xl pt-2xl pb-md flex items-center justify-between gap-md">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Diary</h1>
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-xs rounded-pill bg-light-primary text-light-on-primary px-lg py-sm min-h-[40px] hover:opacity-90">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M5 12h14"></path>
+        </svg>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Quick note</span>
+      </button>
+    </header>
+
+    <main class="px-xl flex flex-col gap-lg">
+      <!-- Four Horizontal Tab Pills -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="flex flex-col gap-md">
+        <div role="tablist" aria-label="Diary categories" class="flex items-center gap-sm overflow-x-auto pb-xs">
+          <button role="tab" aria-selected="true" class="shrink-0 rounded-pill bg-light-primary text-light-on-primary px-lg py-sm min-h-10">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Excuses</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 rounded-pill bg-light-surface border border-light-outline-variant text-light-on-surface-variant px-lg py-sm min-h-10">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Panic drawings</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 rounded-pill bg-light-surface border border-light-outline-variant text-light-on-surface-variant px-lg py-sm min-h-10">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Urges</span>
+          </button>
+          <button role="tab" aria-selected="false" class="shrink-0 rounded-pill bg-light-surface border border-light-outline-variant text-light-on-surface-variant px-lg py-sm min-h-10">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Action Plan</span>
+          </button>
+        </div>
+
+        <!-- Search Input + Sort -->
+        <div class="flex items-center gap-sm">
+          <input type="search" placeholder="Search entries..." class="flex-1 rounded-pill bg-light-surface border-0 px-lg py-sm min-h-11 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary">
+          <select aria-label="Sort entries" class="rounded-pill bg-light-surface border-0 px-md py-sm min-h-11 font-label text-label-sm text-light-on-surface focus:ring-2 focus:ring-light-primary">
+            <option>Newest</option>
+            <option>Oldest</option>
+            <option>A–Z</option>
+          </select>
+        </div>
+
+        <!-- Airy Apple-Notes-style Entry List -->
+        <div role="tabpanel" class="bg-light-surface rounded-lg divide-y divide-light-outline-variant">
+          <article class="p-lg flex flex-col gap-xs">
+            <div class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">&#34;I&#39;m too stressed&#34;</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dec 9</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Reframed: Stress asks for rest and wudu, not another weight on my heart.
+            </p>
+          </article>
+
+          <article class="p-lg flex flex-col gap-xs">
+            <div class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">&#34;Just this once&#34;</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dec 7</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Learned: &#34;Just once&#34; is how the nafs hides the cost of tomorrow morning&#39;s heaviness.
+            </p>
+          </article>
+
+          <article class="p-lg flex flex-col gap-xs">
+            <div class="flex items-center justify-between gap-sm">
+              <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">&#34;I&#39;ll start tomorrow&#34;</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Dec 4</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Action: Made two rak&#39;ahs of wudu and went to sleep early instead of negotiating.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Local-only privacy reassurance -->
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-center pt-sm">
+        Stored locally on this device only. Export JSON anytime in Settings.
+      </p>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (Identical Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-5 h-[68px]">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../tools/Tools.html" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 8v8M8 12h8"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Tools</span>
+        </a>
+        <a href="../diary/Diary.html" aria-current="page" class="flex flex-col items-center justify-center gap-xs text-light-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Diary</span>
+        </a>
+        <a href="#progress" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 20V14M10 20V8M16 20V11M22 20H2"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Progress</span>
+        </a>
+        <a href="#settings" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

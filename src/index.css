@@ -1,0 +1,195 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --nw-primary: #2B6A53;
+  --nw-on-primary: #E5FFF1;
+  --nw-primary-container: #B0F0D3;
+  --nw-on-primary-container: #1B5C46;
+  --nw-secondary: #4D6459;
+  --nw-on-secondary: #E5FFF1;
+  --nw-secondary-container: #CFE9DA;
+  --nw-on-secondary-container: #40574C;
+  --nw-tertiary: #2E676F;
+  --nw-on-tertiary: #EBFCFF;
+  --nw-error: #A83836;
+  --nw-on-error: #FFF7F6;
+  --nw-bg: #F6FAF6;
+  --nw-on-bg: #2B3530;
+  --nw-surface: #FFFFFF;
+  --nw-surface-dim: #D2DDD5;
+  --nw-surface-low: #EFF5EF;
+  --nw-surface-container: #E8F0EA;
+  --nw-surface-high: #E2EAE4;
+  --nw-surface-highest: #DAE5DE;
+  --nw-on-surface: #2B3530;
+  --nw-on-surface-variant: #57615C;
+  --nw-outline: #737D77;
+  --nw-outline-variant: #DAE5DE;
+}
+
+.dark {
+  --nw-primary: #9FCEDE;
+  --nw-on-primary: #124653;
+  --nw-primary-container: #295966;
+  --nw-on-primary-container: #BBEBFB;
+  --nw-secondary: #B2CAD3;
+  --nw-on-secondary: #2D434B;
+  --nw-secondary-container: #283F46;
+  --nw-on-secondary-container: #ABC3CC;
+  --nw-tertiary: #D5E3FF;
+  --nw-on-tertiary: #3B5375;
+  --nw-error: #FA746F;
+  --nw-on-error: #490006;
+  --nw-bg: #0E1416;
+  --nw-on-bg: #DDE7EB;
+  --nw-surface: #141B1D;
+  --nw-surface-dim: #0B0F10;
+  --nw-surface-low: #12181A;
+  --nw-surface-container: #192123;
+  --nw-surface-high: #1E272A;
+  --nw-surface-highest: #253033;
+  --nw-on-surface: #DDE7EB;
+  --nw-on-surface-variant: #A3ADB0;
+  --nw-outline: #6D777B;
+  --nw-outline-variant: #293235;
+}
+
+@theme {
+  --color-nw-primary: var(--nw-primary);
+  --color-nw-on-primary: var(--nw-on-primary);
+  --color-nw-primary-container: var(--nw-primary-container);
+  --color-nw-on-primary-container: var(--nw-on-primary-container);
+  --color-nw-secondary: var(--nw-secondary);
+  --color-nw-on-secondary: var(--nw-on-secondary);
+  --color-nw-secondary-container: var(--nw-secondary-container);
+  --color-nw-on-secondary-container: var(--nw-on-secondary-container);
+  --color-nw-tertiary: var(--nw-tertiary);
+  --color-nw-on-tertiary: var(--nw-on-tertiary);
+  --color-nw-error: var(--nw-error);
+  --color-nw-on-error: var(--nw-on-error);
+  --color-nw-bg: var(--nw-bg);
+  --color-nw-on-bg: var(--nw-on-bg);
+  --color-nw-surface: var(--nw-surface);
+  --color-nw-surface-dim: var(--nw-surface-dim);
+  --color-nw-surface-low: var(--nw-surface-low);
+  --color-nw-surface-container: var(--nw-surface-container);
+  --color-nw-surface-high: var(--nw-surface-high);
+  --color-nw-surface-highest: var(--nw-surface-highest);
+  --color-nw-on-surface: var(--nw-on-surface);
+  --color-nw-on-surface-variant: var(--nw-on-surface-variant);
+  --color-nw-outline: var(--nw-outline);
+  --color-nw-outline-variant: var(--nw-outline-variant);
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-arabic: "Amiri", serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--nw-bg);
+    color: var(--nw-on-bg);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    transition: background-color 180ms ease-out, color 180ms ease-out;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    outline-color: var(--nw-primary);
+  }
+}
+
+/* Custom typography utility classes matching Stitch design tokens */
+.text-display-lg {
+  font-size: 34px;
+  line-height: 40px;
+  letter-spacing: -0.5px;
+  font-weight: 900;
+}
+
+.text-display-lg-mobile {
+  font-size: 30px;
+  line-height: 36px;
+  letter-spacing: -0.4px;
+  font-weight: 900;
+}
+
+.text-headline-lg {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.3px;
+  font-weight: 900;
+}
+
+.text-headline-md {
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: -0.1px;
+  font-weight: 700;
+}
+
+.text-title-sm {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+}
+
+.text-body-lg {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.text-label-sm {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+.text-arabic-ayah {
+  font-family: "Amiri", serif;
+  font-size: 21px;
+  line-height: 38px;
+  font-weight: 400;
+}
+
+/* Breathing animation with reduced-motion respect */
+@keyframes sanctuaryBreathe {
+  0%, 100% {
+    transform: scale(0.86);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.breath-circle-idle {
+  animation: sanctuaryBreathe 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breath-circle-idle {
+    animation: none;
+  }
+}

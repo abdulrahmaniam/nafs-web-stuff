@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panic Attack Tool — Nafs Warrior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abf44dacad1aa63e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'desert-bg': '#FFF8F6',
+        'desert-surface': '#FFFFFF',
+        'desert-accent': '#8C4F3C',
+        'desert-accent-dim': '#FFE9E4',
+        'desert-text': '#3E2F2B',
+        'desert-border': '#F6DDD7',
+        'light-primary': '#2B6A53',
+        'light-on-primary': '#E5FFF1',
+        'light-primary-container': '#B0F0D3',
+        'light-on-primary-container': '#1B5C46',
+        'light-secondary': '#4D6459',
+        'light-on-secondary': '#E5FFF1',
+        'light-secondary-container': '#CFE9DA',
+        'light-on-secondary-container': '#40574C',
+        'light-tertiary': '#2E676F',
+        'light-on-tertiary': '#EBFCFF',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-background': '#F6FAF6',
+        'light-on-background': '#2B3530',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D2DDD5',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E8F0EA',
+        'light-surface-container-high': '#E2EAE4',
+        'light-surface-container-highest': '#DAE5DE',
+        'light-on-surface': '#2B3530',
+        'light-on-surface-variant': '#57615C',
+        'light-outline': '#737D77',
+        'light-outline-variant': '#DAE5DE',
+        'dark-primary': '#9FCEDE',
+        'dark-on-primary': '#124653',
+        'dark-primary-container': '#295966',
+        'dark-on-primary-container': '#BBEBFB',
+        'dark-secondary': '#B2CAD3',
+        'dark-on-secondary': '#2D434B',
+        'dark-secondary-container': '#283F46',
+        'dark-on-secondary-container': '#ABC3CC',
+        'dark-tertiary': '#D5E3FF',
+        'dark-on-tertiary': '#3B5375',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-background': '#0E1416',
+        'dark-on-background': '#DDE7EB',
+        'dark-surface': '#141B1D',
+        'dark-surface-dim': '#0B0F10',
+        'dark-surface-container-low': '#0E1416',
+        'dark-surface-container': '#141B1D',
+        'dark-surface-container-high': '#192123',
+        'dark-surface-container-highest': '#1E272A',
+        'dark-on-surface': '#DDE7EB',
+        'dark-on-surface-variant': '#A3ADB0',
+        'dark-outline': '#6D777B',
+        'dark-outline-variant': '#293235',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'pill': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '900' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '900' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'arabic-ayah': ['21px', { lineHeight: '38px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;900&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <style>
+    @keyframes breathe {
+      0%, 100% { transform: scale(0.85); }
+      50% { transform: scale(1.08); }
+    }
+    .breath-circle {
+      animation: breathe 8s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .breath-circle { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto px-xl py-2xl flex flex-col justify-between gap-xl">
+    <!-- Overlay Top Bar -->
+    <header class="flex items-center justify-between gap-md">
+      <div class="flex flex-col gap-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Panic Attack · Step 1 of 4</span>
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Slow your breath</h1>
+      </div>
+      <a href="../tools/Tools.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close Panic Attack tool" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </a>
+    </header>
+
+    <!-- 4-Step Progress Bar -->
+    <div class="grid grid-cols-4 gap-sm" aria-label="Tool progress">
+      <span class="h-1.5 rounded-full bg-light-primary"></span>
+      <span class="h-1.5 rounded-full bg-light-outline-variant"></span>
+      <span class="h-1.5 rounded-full bg-light-outline-variant"></span>
+      <span class="h-1.5 rounded-full bg-light-outline-variant"></span>
+    </div>
+
+    <!-- Step 1: Breathing Circle + Pattern & Controls -->
+    <main class="flex flex-col items-center gap-2xl">
+      <!-- Breathing Circle -->
+      <div class="relative w-56 h-56 flex items-center justify-center">
+        <div class="breath-circle w-48 h-48 rounded-full bg-light-primary-container border-2 border-light-primary flex flex-col items-center justify-center gap-xs">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary-container">Inhale</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container tabular-nums">4 seconds</span>
+        </div>
+      </div>
+
+      <!-- Pattern Selector Pills -->
+      <section class="w-full flex flex-col gap-sm items-center">
+        <div class="grid grid-cols-3 gap-sm w-full">
+          <button type="button" aria-pressed="true" class="rounded-pill bg-light-primary text-light-on-primary py-sm min-h-10">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">4-7-8</span>
+          </button>
+          <button type="button" aria-pressed="false" class="rounded-pill bg-light-surface-container-low text-light-on-surface-variant py-sm min-h-10 hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Box (4-4-4)</span>
+          </button>
+          <button type="button" aria-pressed="false" class="rounded-pill bg-light-surface-container-low text-light-on-surface-variant py-sm min-h-10 hover:bg-light-surface-container">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Coherence</span>
+          </button>
+        </div>
+
+        <!-- Optional timing tucked away to avoid panic-time overwhelm -->
+        <details class="w-full">
+          <summary data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-center cursor-pointer py-sm list-none">
+            Adjust pace &amp; cycles
+          </summary>
+          <div class="bg-light-surface rounded-lg p-lg flex flex-col gap-md mt-xs">
+            <div class="flex items-center justify-between">
+              <label for="inhale-range" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Inhale</label>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">4s</span>
+            </div>
+            <input id="inhale-range" type="range" min="2" max="8" value="4" class="w-full accent-light-primary">
+            <div class="flex items-center justify-between">
+              <label for="hold-range" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Hold</label>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">7s</span>
+            </div>
+            <input id="hold-range" type="range" min="0" max="10" value="7" class="w-full accent-light-primary">
+            <div class="flex items-center justify-between">
+              <label for="exhale-range" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Exhale</label>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">8s</span>
+            </div>
+            <input id="exhale-range" type="range" min="2" max="12" value="8" class="w-full accent-light-primary">
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <!-- Bottom Step Action -->
+    <footer class="flex flex-col gap-xs">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center rounded-pill bg-light-primary text-light-on-primary px-2xl py-md min-h-12 hover:opacity-90">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">I&#39;m ready for grounding</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>

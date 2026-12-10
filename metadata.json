@@ -1,0 +1,6 @@
+{
+  "name": "Nafs Warrior",
+  "description": "A quiet, private sanctuary for Islamic self-mastery, panic relief, urge pausing, and compassionate reflection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

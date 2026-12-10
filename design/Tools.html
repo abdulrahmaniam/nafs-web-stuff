@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tools — Nafs Warrior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abf44dacad1aa63e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'desert-bg': '#FFF8F6',
+        'desert-surface': '#FFFFFF',
+        'desert-accent': '#8C4F3C',
+        'desert-accent-dim': '#FFE9E4',
+        'desert-text': '#3E2F2B',
+        'desert-border': '#F6DDD7',
+        'light-primary': '#2B6A53',
+        'light-on-primary': '#E5FFF1',
+        'light-primary-container': '#B0F0D3',
+        'light-on-primary-container': '#1B5C46',
+        'light-secondary': '#4D6459',
+        'light-on-secondary': '#E5FFF1',
+        'light-secondary-container': '#CFE9DA',
+        'light-on-secondary-container': '#40574C',
+        'light-tertiary': '#2E676F',
+        'light-on-tertiary': '#EBFCFF',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-background': '#F6FAF6',
+        'light-on-background': '#2B3530',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D2DDD5',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E8F0EA',
+        'light-surface-container-high': '#E2EAE4',
+        'light-surface-container-highest': '#DAE5DE',
+        'light-on-surface': '#2B3530',
+        'light-on-surface-variant': '#57615C',
+        'light-outline': '#737D77',
+        'light-outline-variant': '#DAE5DE',
+        'dark-primary': '#9FCEDE',
+        'dark-on-primary': '#124653',
+        'dark-primary-container': '#295966',
+        'dark-on-primary-container': '#BBEBFB',
+        'dark-secondary': '#B2CAD3',
+        'dark-on-secondary': '#2D434B',
+        'dark-secondary-container': '#283F46',
+        'dark-on-secondary-container': '#ABC3CC',
+        'dark-tertiary': '#D5E3FF',
+        'dark-on-tertiary': '#3B5375',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-background': '#0E1416',
+        'dark-on-background': '#DDE7EB',
+        'dark-surface': '#141B1D',
+        'dark-surface-dim': '#0B0F10',
+        'dark-surface-container-low': '#0E1416',
+        'dark-surface-container': '#141B1D',
+        'dark-surface-container-high': '#192123',
+        'dark-surface-container-highest': '#1E272A',
+        'dark-on-surface': '#DDE7EB',
+        'dark-on-surface-variant': '#A3ADB0',
+        'dark-outline': '#6D777B',
+        'dark-outline-variant': '#293235',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'pill': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '900' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '900' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'arabic-ayah': ['21px', { lineHeight: '38px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;900&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto pb-24">
+    <header class="px-xl pt-2xl pb-lg flex flex-col gap-xs">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Tools</h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+        Quiet, private companions for the exact moment a wave hits.
+      </p>
+    </header>
+
+    <main class="px-xl flex flex-col gap-lg">
+      <!-- Tool 1: Panic Attack -->
+      <a href="../panic-tool/PanicAttackTool.html" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg p-lg flex flex-col gap-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <div class="w-full h-24 rounded-md bg-light-surface-container-low flex items-center justify-center">
+          <svg class="w-40 h-20 text-light-primary" viewBox="0 0 180 96" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="90" cy="48" r="32" class="text-light-outline-variant" stroke="currentColor"></circle>
+            <circle cx="90" cy="48" r="20"></circle>
+            <circle cx="90" cy="48" r="8"></circle>
+            <path d="M24 72C44 58 62 78 90 66C118 54 136 74 156 62"></path>
+          </svg>
+        </div>
+        <div class="flex items-center justify-between gap-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Panic Attack</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-md py-xs rounded-full bg-light-surface-container text-light-primary tabular-nums">6 sessions</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Guided breathing circle, 5-4-3-2-1 grounding, and a quiet canvas to draw what the anxiety feels like.
+        </p>
+      </a>
+
+      <!-- Tool 2: Urge Button -->
+      <a href="#urge-tool" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg p-lg flex flex-col gap-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <div class="w-full h-24 rounded-md bg-light-surface-container-low flex items-center justify-center">
+          <svg class="w-40 h-20 text-light-primary" viewBox="0 0 180 96" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M28 72H152" class="text-light-outline-variant" stroke="currentColor"></path>
+            <path d="M46 72C60 36 80 28 90 28C100 28 120 36 134 72"></path>
+            <path d="M90 16V28"></path>
+            <path d="M68 72V56C68 48 78 42 90 42C102 42 112 48 112 56V72"></path>
+          </svg>
+        </div>
+        <div class="flex items-center justify-between gap-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Urge Button</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-md py-xs rounded-full bg-light-surface-container text-light-primary tabular-nums">11 sessions</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Three slow breath cycles, four honest yes/no interrupt questions, trigger logging, and one small next step.
+        </p>
+      </a>
+
+      <!-- Tool 3: Excuse Button -->
+      <a href="#excuse-tool" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface rounded-lg p-lg flex flex-col gap-md hover:bg-light-surface-container-low transition-colors duration-state-change">
+        <div class="w-full h-24 rounded-md bg-light-surface-container-low flex items-center justify-center">
+          <svg class="w-40 h-20 text-light-primary" viewBox="0 0 180 96" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="34" y="24" width="48" height="48" rx="10" class="text-light-outline-variant" stroke="currentColor"></rect>
+            <path d="M50 48H66"></path>
+            <path d="M88 48H102"></path>
+            <path d="M97 42L103 48L97 54"></path>
+            <rect x="108" y="24" width="44" height="48" rx="10"></rect>
+            <path d="M122 48L128 54L140 42"></path>
+          </svg>
+        </div>
+        <div class="flex items-center justify-between gap-sm">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Excuse Button</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-md py-xs rounded-full bg-light-surface-container text-light-primary tabular-nums">9 sessions</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Name the lie the nafs is whispering—like &#34;Just this once&#34;—reframe it with truth, and write what you learned.
+        </p>
+      </a>
+
+      <!-- Two smaller sub-cards below: Feedback and Contact & Credits -->
+      <section class="grid grid-cols-2 gap-md items-stretch">
+        <a href="#feedback" class="h-full bg-light-surface rounded-lg p-md flex flex-col justify-between gap-sm hover:bg-light-surface-container-low">
+          <svg class="w-5 h-5 text-light-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"></path>
+          </svg>
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Feedback</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Share ideas</span>
+          </div>
+        </a>
+        <a href="#credits" class="h-full bg-light-surface rounded-lg p-md flex flex-col justify-between gap-sm hover:bg-light-surface-container-low">
+          <svg class="w-5 h-5 text-light-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 16v-4M12 8h.01"></path>
+          </svg>
+          <div class="flex flex-col gap-xs">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Credits</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Team &amp; research</span>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (Identical Shell) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-5 h-[68px]">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../tools/Tools.html" aria-current="page" class="flex flex-col items-center justify-center gap-xs text-light-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 8v8M8 12h8"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Tools</span>
+        </a>
+        <a href="../diary/Diary.html" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Diary</span>
+        </a>
+        <a href="#progress" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 20V14M10 20V8M16 20V11M22 20H2"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Progress</span>
+        </a>
+        <a href="#settings" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

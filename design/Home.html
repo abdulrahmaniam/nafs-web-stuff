@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Nafs Warrior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abf44dacad1aa63e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'desert-bg': '#FFF8F6',
+        'desert-surface': '#FFFFFF',
+        'desert-accent': '#8C4F3C',
+        'desert-accent-dim': '#FFE9E4',
+        'desert-text': '#3E2F2B',
+        'desert-border': '#F6DDD7',
+        'light-primary': '#2B6A53',
+        'light-on-primary': '#E5FFF1',
+        'light-primary-container': '#B0F0D3',
+        'light-on-primary-container': '#1B5C46',
+        'light-secondary': '#4D6459',
+        'light-on-secondary': '#E5FFF1',
+        'light-secondary-container': '#CFE9DA',
+        'light-on-secondary-container': '#40574C',
+        'light-tertiary': '#2E676F',
+        'light-on-tertiary': '#EBFCFF',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-background': '#F6FAF6',
+        'light-on-background': '#2B3530',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D2DDD5',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E8F0EA',
+        'light-surface-container-high': '#E2EAE4',
+        'light-surface-container-highest': '#DAE5DE',
+        'light-on-surface': '#2B3530',
+        'light-on-surface-variant': '#57615C',
+        'light-outline': '#737D77',
+        'light-outline-variant': '#DAE5DE',
+        'dark-primary': '#9FCEDE',
+        'dark-on-primary': '#124653',
+        'dark-primary-container': '#295966',
+        'dark-on-primary-container': '#BBEBFB',
+        'dark-secondary': '#B2CAD3',
+        'dark-on-secondary': '#2D434B',
+        'dark-secondary-container': '#283F46',
+        'dark-on-secondary-container': '#ABC3CC',
+        'dark-tertiary': '#D5E3FF',
+        'dark-on-tertiary': '#3B5375',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-background': '#0E1416',
+        'dark-on-background': '#DDE7EB',
+        'dark-surface': '#141B1D',
+        'dark-surface-dim': '#0B0F10',
+        'dark-surface-container-low': '#0E1416',
+        'dark-surface-container': '#141B1D',
+        'dark-surface-container-high': '#192123',
+        'dark-surface-container-highest': '#1E272A',
+        'dark-on-surface': '#DDE7EB',
+        'dark-on-surface-variant': '#A3ADB0',
+        'dark-outline': '#6D777B',
+        'dark-outline-variant': '#293235',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'pill': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '900' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '900' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'arabic-ayah': ['21px', { lineHeight: '38px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;900&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto pb-24">
+    <!-- Top Header: Greeting + Compact Inline Stats -->
+    <header class="px-xl pt-2xl pb-lg flex flex-col gap-md">
+      <div class="flex items-center justify-between gap-sm">
+        <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-sm rounded-full bg-light-surface-container-low text-light-on-surface px-md py-xs min-h-9">
+          <svg class="w-4 h-4 text-light-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Peaceful night, Amina</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">14d · 340 pts</span>
+      </div>
+
+      <!-- Immediate 1-Tap Quick Tools right in thumb reach -->
+      <section aria-label="Quick tools" class="grid grid-cols-3 gap-sm items-stretch">
+        <a href="../panic-tool/PanicAttackTool.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-primary text-light-on-primary rounded-lg p-md flex flex-col items-start justify-between gap-sm hover:opacity-95">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="8"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm">Panic</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm opacity-85">Breathe now</span>
+          </div>
+        </a>
+
+        <a href="../tools/Tools.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container text-light-on-surface rounded-lg p-md flex flex-col items-start justify-between gap-sm hover:bg-light-surface-container-high">
+          <svg class="w-5 h-5 text-light-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v18M5 10l7-7 7 7"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm">Urge</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Pause &amp; log</span>
+          </div>
+        </a>
+
+        <a href="../tools/Tools.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container text-light-on-surface rounded-lg p-md flex flex-col items-start justify-between gap-sm hover:bg-light-surface-container-high">
+          <svg class="w-5 h-5 text-light-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 12h16M4 6h10M4 18h12"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm">Excuse</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Reframe</span>
+          </div>
+        </a>
+      </section>
+    </header>
+
+    <main class="px-xl flex flex-col gap-xl">
+      <!-- Slim Paused Session Banner -->
+      <a href="../panic-tool/PanicAttackTool.html" class="bg-light-surface-container-low rounded-pill px-lg py-sm flex items-center justify-between gap-md hover:bg-light-surface-container">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Resume Panic Step 2 · Grounding</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Continue</span>
+      </a>
+
+      <!-- Unified Sanctuary Courtyard + 7-Day Rhythm Card -->
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface rounded-lg p-lg flex flex-col gap-lg">
+        <div class="flex items-center justify-between gap-sm">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Tier 3 · Roof</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Sanctuary courtyard</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">110 pts to Garden</span>
+        </div>
+
+        <!-- Hand-drawn single-accent line-art SVG courtyard -->
+        <div class="w-full rounded-md bg-light-surface-container-low py-md flex items-center justify-center">
+          <svg class="w-full max-w-[260px] h-28 text-light-primary" viewBox="0 0 280 128" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-label="Courtyard at Tier 3 Roof">
+            <path d="M24 112H256" class="text-light-outline-variant" stroke="currentColor"></path>
+            <path d="M44 112V104H236V112"></path>
+            <path d="M56 104V58H224V104"></path>
+            <path d="M122 104V78C122 68 130 61 140 61C150 61 158 68 158 78V104"></path>
+            <path d="M80 86V76C80 71 84 68 88 68C92 68 96 71 96 76V86H80Z"></path>
+            <path d="M184 86V76C184 71 188 68 192 68C196 68 200 71 200 76V86H184Z"></path>
+            <path d="M46 58L140 24L234 58"></path>
+            <path d="M118 40C118 27 128 18 140 18C152 18 162 27 162 40"></path>
+            <path d="M140 12V18"></path>
+          </svg>
+        </div>
+
+        <div class="w-full h-1.5 rounded-full bg-light-surface-container overflow-hidden">
+          <div class="h-full w-3/4 rounded-full bg-light-primary"></div>
+        </div>
+
+        <!-- 7-Day Week Strip integrated cleanly -->
+        <div class="flex items-center justify-between pt-xs">
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">M</span>
+            <span class="w-5 h-5 rounded-full bg-light-primary"></span>
+          </div>
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">T</span>
+            <span class="w-5 h-5 rounded-full bg-light-primary"></span>
+          </div>
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">W</span>
+            <span class="w-5 h-5 rounded-full bg-light-primary"></span>
+          </div>
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">T</span>
+            <span class="w-5 h-5 rounded-full bg-light-primary"></span>
+          </div>
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">F</span>
+            <span class="w-5 h-5 rounded-full border-2 border-light-primary bg-light-surface-container-low"></span>
+          </div>
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">S</span>
+            <span class="w-5 h-5 rounded-full bg-light-surface-container"></span>
+          </div>
+          <div class="flex flex-col items-center gap-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">S</span>
+            <span class="w-5 h-5 rounded-full bg-light-surface-container"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ayah Section (Airy, borderless) -->
+      <section class="px-xs flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Quran 12:53</span>
+          <button type="button" onclick="document.getElementById(&#39;dua-modal&#39;).classList.remove(&#39;hidden&#39;)" class="inline-flex items-center gap-xs text-light-primary hover:underline min-h-9">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Make du&#39;a for the nafs</span>
+          </button>
+        </div>
+        <p dir="rtl" lang="ar" data-design-text-token="arabic-ayah" class="font-arabic text-arabic-ayah text-light-on-surface text-right">
+          إِنَّ النَّفْسَ لَأَمَّارَةٌ بِالسُّوءِ إِلَّا مَا رَحِمَ رَبِّي
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          &#34;Indeed, the nafs is a persistent enjoiner of evil, except those upon which my Lord has mercy.&#34;
+        </p>
+      </section>
+
+      <!-- Today's Focus & Latest Reflection (Clean divider list) -->
+      <section class="bg-light-surface rounded-lg divide-y divide-light-outline-variant">
+        <div class="p-lg flex items-center gap-md">
+          <span class="w-5 h-5 rounded-full border-2 border-light-primary shrink-0"></span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Today&#39;s focus</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+              Leave phone charging outside the bedroom after Isha.
+            </p>
+          </div>
+        </div>
+        <a href="../diary/Diary.html" class="p-lg flex flex-col gap-xs hover:bg-light-surface-container-low rounded-b-lg">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Latest reflection</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Yesterday</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+            &#34;I&#39;m too stressed&#34; — Stress asks for rest and wudu, not another weight on my heart.
+          </p>
+        </a>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (5 Thumb-Zone Tabs) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-md mx-auto grid grid-cols-5 h-[68px]">
+        <a href="../home/Home.html" aria-current="page" class="flex flex-col items-center justify-center gap-xs text-light-primary">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../tools/Tools.html" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 8v8M8 12h8"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Tools</span>
+        </a>
+        <a href="../diary/Diary.html" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Diary</span>
+        </a>
+        <a href="#progress" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 20V14M10 20V8M16 20V11M22 20H2"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Progress</span>
+        </a>
+        <a href="#settings" class="flex flex-col items-center justify-center gap-xs text-light-on-surface-variant hover:text-light-on-surface">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Settings</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Du'a Modal (Sahih Muslim) -->
+  <div id="dua-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-light-on-surface/45 px-xl">
+    <div class="w-full max-w-sm bg-light-surface border border-light-outline-variant rounded-lg p-xl flex flex-col gap-lg">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Sahih Muslim 2722</span>
+        <button type="button" onclick="document.getElementById(&#39;dua-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close du&#39;a modal" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <p dir="rtl" lang="ar" data-design-text-token="arabic-ayah" class="font-arabic text-arabic-ayah text-light-on-surface text-right">
+        اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا
+      </p>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+        &#34;O Allah, grant my nafs its taqwa and purify it, for You are the Best of those who purify it. You are its Guardian and Master.&#34;
+      </p>
+      <button type="button" onclick="document.getElementById(&#39;dua-modal&#39;).classList.add(&#39;hidden&#39;)" class="w-full rounded-pill bg-light-primary text-light-on-primary py-md min-h-[48px]">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Ameen</span>
+      </button>
+    </div>
+  </div>
+
+
+</body></html>

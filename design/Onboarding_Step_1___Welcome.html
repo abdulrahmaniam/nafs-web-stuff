@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding Step 1 — Nafs Warrior</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abf44dacad1aa63e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'desert-bg': '#FFF8F6',
+        'desert-surface': '#FFFFFF',
+        'desert-accent': '#8C4F3C',
+        'desert-accent-dim': '#FFE9E4',
+        'desert-text': '#3E2F2B',
+        'desert-border': '#F6DDD7',
+        'light-primary': '#2B6A53',
+        'light-on-primary': '#E5FFF1',
+        'light-primary-container': '#B0F0D3',
+        'light-on-primary-container': '#1B5C46',
+        'light-secondary': '#4D6459',
+        'light-on-secondary': '#E5FFF1',
+        'light-secondary-container': '#CFE9DA',
+        'light-on-secondary-container': '#40574C',
+        'light-tertiary': '#2E676F',
+        'light-on-tertiary': '#EBFCFF',
+        'light-error': '#A83836',
+        'light-on-error': '#FFF7F6',
+        'light-background': '#F6FAF6',
+        'light-on-background': '#2B3530',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D2DDD5',
+        'light-surface-container-low': '#EFF5EF',
+        'light-surface-container': '#E8F0EA',
+        'light-surface-container-high': '#E2EAE4',
+        'light-surface-container-highest': '#DAE5DE',
+        'light-on-surface': '#2B3530',
+        'light-on-surface-variant': '#57615C',
+        'light-outline': '#737D77',
+        'light-outline-variant': '#DAE5DE',
+        'dark-primary': '#9FCEDE',
+        'dark-on-primary': '#124653',
+        'dark-primary-container': '#295966',
+        'dark-on-primary-container': '#BBEBFB',
+        'dark-secondary': '#B2CAD3',
+        'dark-on-secondary': '#2D434B',
+        'dark-secondary-container': '#283F46',
+        'dark-on-secondary-container': '#ABC3CC',
+        'dark-tertiary': '#D5E3FF',
+        'dark-on-tertiary': '#3B5375',
+        'dark-error': '#FA746F',
+        'dark-on-error': '#490006',
+        'dark-background': '#0E1416',
+        'dark-on-background': '#DDE7EB',
+        'dark-surface': '#141B1D',
+        'dark-surface-dim': '#0B0F10',
+        'dark-surface-container-low': '#0E1416',
+        'dark-surface-container': '#141B1D',
+        'dark-surface-container-high': '#192123',
+        'dark-surface-container-highest': '#1E272A',
+        'dark-on-surface': '#DDE7EB',
+        'dark-on-surface-variant': '#A3ADB0',
+        'dark-outline': '#6D777B',
+        'dark-outline-variant': '#293235',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'pill': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '900' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '900' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-sm': ['15px', { lineHeight: '20px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'arabic-ayah': ['21px', { lineHeight: '38px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;900&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto px-xl py-2xl flex flex-col justify-between gap-2xl">
+    <!-- Top bar: 5-step dot indicators top-left + Skip top-right -->
+    <header class="flex items-center justify-between gap-md">
+      <div class="flex items-center gap-sm" aria-label="Step 1 of 5">
+        <span class="w-6 h-2 rounded-full bg-light-primary"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+        <span class="w-2 h-2 rounded-full bg-light-outline-variant"></span>
+      </div>
+      <a href="../home/Home.html" class="inline-flex items-center justify-center min-h-[44px] px-md rounded-pill text-light-on-surface-variant hover:text-light-on-surface">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Skip</span>
+      </a>
+    </header>
+
+    <!-- Main onboarding content -->
+    <main class="flex flex-col gap-2xl">
+      <!-- Hand-drawn single-accent SVG sanctuary emblem -->
+      <div class="w-14 h-14 rounded-lg bg-light-surface-container-low flex items-center justify-center">
+        <svg class="w-8 h-8 text-light-primary" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 4C11.5 4 7 9.5 7 15.5V28H29V15.5C29 9.5 24.5 4 18 4Z"></path>
+          <path d="M13 28V20.5C13 17.5 15.2 15 18 15C20.8 15 23 17.5 23 20.5V28"></path>
+          <path d="M18 9V11"></path>
+        </svg>
+      </div>
+
+      <div class="flex flex-col gap-sm">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">
+          As-salamu alaykum.
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+          A quiet, private space for the moments between professional care—grounded in adab, never shame.
+        </p>
+      </div>
+
+      <!-- Effortless Name + 1-Tap Sign In -->
+      <section class="flex flex-col gap-md">
+        <input id="user-name" type="text" aria-label="Your first name or nickname" placeholder="What should we call you?" value="Amina" class="w-full rounded-lg bg-light-surface-container-low border-0 px-lg py-md min-h-12 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary">
+
+        <!-- Continue with Google button -->
+        <button id="google-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="document.getElementById(&#39;google-sheet&#39;).classList.remove(&#39;hidden&#39;)" class="w-full inline-flex items-center justify-center gap-md rounded-pill bg-light-surface text-light-on-surface border border-light-outline-variant px-2xl py-md min-h-12 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 12.2c0-.7-.1-1.3-.2-2H12v3.8h4.5c-.2 1-.8 1.9-1.7 2.5v2.1h2.7c1.6-1.5 2.5-3.7 2.5-6.4Z"></path>
+            <path d="M12 20c2.2 0 4.1-.7 5.5-2l-2.7-2.1c-.7.5-1.7.8-2.8.8-2.1 0-4-1.4-4.6-3.4H4.6v2.1C6 18.2 8.8 20 12 20Z"></path>
+            <path d="M7.4 13.3c-.2-.5-.3-1-.3-1.6s.1-1.1.3-1.6V8H4.6C3.9 9.2 3.5 10.6 3.5 12s.4 2.8 1.1 4l2.8-2.7Z"></path>
+            <path d="M12 6.8c1.2 0 2.3.4 3.1 1.2l2.4-2.4C16.1 4.3 14.2 3.5 12 3.5 8.8 3.5 6 5.3 4.6 8l2.8 2.1c.6-2 2.5-3.3 4.6-3.3Z"></path>
+          </svg>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue with Google</span>
+        </button>
+
+        <div class="flex items-center justify-center">
+          <button type="button" class="min-h-11 px-md text-light-on-surface-variant hover:text-light-primary">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Or sign up with email</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom primary CTA -->
+    <footer class="flex flex-col gap-sm pt-md">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center rounded-pill bg-light-primary text-light-on-primary px-2xl py-md min-h-12 transition-opacity duration-state-change ease-state-change hover:opacity-90">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue</span>
+      </button>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-center">
+        Writings stay private on your device.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Native-style Google Account Chooser Bottom Sheet (hidden by default, opens on tap) -->
+  <div id="google-sheet" class="hidden fixed inset-0 z-50 flex items-end justify-center bg-light-on-surface/40">
+    <div class="w-full max-w-md bg-light-surface border-t border-light-outline-variant rounded-t-lg p-xl flex flex-col gap-lg">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Choose an account</h2>
+        <button type="button" onclick="document.getElementById(&#39;google-sheet&#39;).classList.add(&#39;hidden&#39;)" aria-label="Close account chooser" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-col gap-sm">
+        <button type="button" onclick="document.getElementById(&#39;google-sheet&#39;).classList.add(&#39;hidden&#39;)" class="w-full flex items-center gap-md p-md rounded-md border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low text-left">
+          <span class="w-10 h-10 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center font-headline text-title-sm">A</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Amina Rahman</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">amina.rahman@gmail.com</span>
+          </div>
+        </button>
+        <button type="button" onclick="document.getElementById(&#39;google-sheet&#39;).classList.add(&#39;hidden&#39;)" class="w-full flex items-center gap-md p-md rounded-md border border-light-outline-variant bg-light-surface hover:bg-light-surface-container-low text-left">
+          <span class="w-10 h-10 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center font-headline text-title-sm">Y</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Yusuf Tariq</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">yusuf.tariq@gmail.com</span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+</body></html>
